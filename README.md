@@ -2,43 +2,43 @@
 
 #### 👷 Check out what I'm currently working on
 
+- [lucacome/karabiner-config](https://github.com/lucacome/karabiner-config) -  (1 day ago)
 - [lucacome/dotfiles](https://github.com/lucacome/dotfiles) -  (1 day ago)
 - [opentracing-contrib/nginx-opentracing](https://github.com/opentracing-contrib/nginx-opentracing) - NGINX plugin for OpenTracing (1 week ago)
-- [lucacome/nginx-ubi](https://github.com/lucacome/nginx-ubi) - NGINX Docker image based on Red Hat Universal Base Image (2 weeks ago)
-- [lucacome/draft-release](https://github.com/lucacome/draft-release) - Draft the next GitHub release (1 month ago)
+- [lucacome/nginx-ubi](https://github.com/lucacome/nginx-ubi) - NGINX Docker image based on Red Hat Universal Base Image (3 weeks ago)
 - [lucacome/docker-image-update-checker](https://github.com/lucacome/docker-image-update-checker) - Docker Image Update Checker Action (1 month ago)
 
 #### 🌱 My latest projects
 
+- [lucacome/karabiner-config](https://github.com/lucacome/karabiner-config) - 
 - [lucacome/adguardlogs](https://github.com/lucacome/adguardlogs) - Analyze AdGuard query logs
 - [lucacome/chrome-cli](https://github.com/lucacome/chrome-cli) - Control Google Chrome from the command line
 - [lucacome/homebrew-tap](https://github.com/lucacome/homebrew-tap) - Homebrew Formulae to my binaries
 - [lucacome/common](https://github.com/lucacome/common) - Common files
-- [lucacome/tailout](https://github.com/lucacome/tailout) - Spawn an exit node for your tailnet anywhere
 
 #### 🔭 Latest releases I've contributed to
 
-- [jdx/hk](https://github.com/jdx/hk) ([v2.15.0](https://github.com/jdx/hk/releases/tag/v2.15.0), 1 day ago) - git hooks and project lints
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-11-29](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-11-29), 1 day ago) - Proxmox VE Helper-Scripts (Community Edition) 
+- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.110.0](https://github.com/docker/actions-toolkit/releases/tag/v0.110.0), today) - Toolkit for Docker (GitHub) Actions
+- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-01](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-01), today) - Proxmox VE Helper-Scripts (Community Edition) 
+- [jdx/hk](https://github.com/jdx/hk) ([v2.15.0](https://github.com/jdx/hk/releases/tag/v2.15.0), 2 days ago) - git hooks and project lints
 - [bitwarden/clients](https://github.com/bitwarden/clients) ([cli-v2026.11.1](https://github.com/bitwarden/clients/releases/tag/cli-v2026.11.1), 1 week ago) - Bitwarden client apps (web, browser extension, desktop, and cli).
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.109.0](https://github.com/docker/actions-toolkit/releases/tag/v0.109.0), 3 weeks ago) - Toolkit for Docker (GitHub) Actions
 - [opentracing-contrib/go-gin](https://github.com/opentracing-contrib/go-gin) ([v2.0.3](https://github.com/opentracing-contrib/go-gin/releases/tag/v2.0.3), 3 months ago) - OpenTracing middleware for gin-gonic
 
 #### 🔨 My recent Pull Requests
 
-- [feat(global): add smartrecruiters-search](https://github.com/ai-job-search-dev/community-portals/pull/71) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (5 days ago)
-- [feat(global): add oraclecloud-search](https://github.com/ai-job-search-dev/community-portals/pull/70) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (5 days ago)
-- [feat(global): add workable-search](https://github.com/ai-job-search-dev/community-portals/pull/69) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (5 days ago)
-- [feat(global): add icims-search](https://github.com/ai-job-search-dev/community-portals/pull/68) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (5 days ago)
-- [feat(global): add lever-search](https://github.com/ai-job-search-dev/community-portals/pull/67) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (5 days ago)
+- [feat: let the workspace widget order its cells](https://github.com/stablebox/StableBar/pull/978) on [stablebox/StableBar](https://github.com/stablebox/StableBar) (today)
+- [feat(global): add smartrecruiters-search](https://github.com/ai-job-search-dev/community-portals/pull/71) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (6 days ago)
+- [feat(global): add oraclecloud-search](https://github.com/ai-job-search-dev/community-portals/pull/70) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (6 days ago)
+- [feat(global): add workable-search](https://github.com/ai-job-search-dev/community-portals/pull/69) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (6 days ago)
+- [feat(global): add icims-search](https://github.com/ai-job-search-dev/community-portals/pull/68) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (6 days ago)
 
 #### ⭐ Recent Stars
 
-- [junegunn/fzf](https://github.com/junegunn/fzf) - :cherry_blossom: A command-line fuzzy finder (1 day ago)
-- [tj/git-extras](https://github.com/tj/git-extras) - GIT utilities -- repo summary, repl, changelog population, author commit percentages and more (3 days ago)
+- [evan-liu/karabiner.ts](https://github.com/evan-liu/karabiner.ts) - Write Karabiner-Elements configuration in TypeScript (today)
+- [stablebox/StableBar](https://github.com/stablebox/StableBar) - A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or KiwiDesk workspaces. A free, open-source alternative to SketchyBar. (today)
+- [junegunn/fzf](https://github.com/junegunn/fzf) - :cherry_blossom: A command-line fuzzy finder (2 days ago)
+- [tj/git-extras](https://github.com/tj/git-extras) - GIT utilities -- repo summary, repl, changelog population, author commit percentages and more (4 days ago)
 - [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) - A skill to stop your coding agent from burying the answer. ADHD-friendly output. (1 week ago)
-- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings (1 week ago)
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. (1 week ago)
 
 #### 👯 Check out some of my recent followers
 
