@@ -14,17 +14,27 @@ permissions:
 
 jobs:
   readme:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
+      - name: Check out code
+        uses: actions/checkout@v7.0.1
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2.2.0
         with:
           bun-version: 1.4.2
-      - run: bun test
-      - run: bun scripts/readme.ts
+
+      - name: Run tests
+        run: bun test
+
+      - name: Generate README
+        run: bun scripts/readme.ts
         env:
           GH_TOKEN: ${{ secrets.GH_PAT }}
-      - uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+
+      - name: Commit changes
+        uses: stefanzweifel/git-auto-commit-action@v7.2.1
         with:
           commit_message: "Update generated README"
           branch: main
