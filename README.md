@@ -1,62 +1,69 @@
-### Hi there 👋
+<div align="center">
 
-#### 👷 Check out what I'm currently working on
+# Hi there 👋 I'm Luca
 
-- [lucacome/dotfiles](https://github.com/lucacome/dotfiles) -  (4 days ago)
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) - Proxmox VE Helper-Scripts (Community Edition)  (5 days ago)
-- [stablebox/StableBar](https://github.com/stablebox/StableBar) - A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or KiwiDesk workspaces. A free, open-source alternative to SketchyBar. (5 days ago)
-- [lucacome/karabiner-config](https://github.com/lucacome/karabiner-config) -  (1 week ago)
-- [opentracing-contrib/nginx-opentracing](https://github.com/opentracing-contrib/nginx-opentracing) - NGINX plugin for OpenTracing (2 weeks ago)
+![profile views](https://visitor-badge.laobi.icu/badge?page_id=lucacome.visitor-badge)
+![followers](https://img.shields.io/github/followers/lucacome?label=followers&style=flat-square&color=0e75b6)
+![repositories](https://img.shields.io/badge/repositories-117-0e75b6?style=flat-square)
 
-#### 🌱 My latest projects
+</div>
 
-- [lucacome/karabiner-config](https://github.com/lucacome/karabiner-config) - 
-- [lucacome/adguardlogs](https://github.com/lucacome/adguardlogs) - Analyze AdGuard query logs
-- [lucacome/chrome-cli](https://github.com/lucacome/chrome-cli) - Control Google Chrome from the command line
-- [lucacome/homebrew-tap](https://github.com/lucacome/homebrew-tap) - Homebrew Formulae to my binaries
-- [lucacome/common](https://github.com/lucacome/common) - Common files
+## 👷 What I'm working on
 
-#### 🔭 Latest releases I've contributed to
+- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 4 days ago</sub>
+- [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 4 days ago</sub>
+- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 5 days ago</sub>
+- [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
+- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 2 weeks ago</sub>
 
-- [bitwarden/clients](https://github.com/bitwarden/clients) ([web-v2026.11.1](https://github.com/bitwarden/clients/releases/tag/web-v2026.11.1), today) - Bitwarden client apps (web, browser extension, desktop, and cli).
-- [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) ([2026-12-07](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-07), today) - Proxmox VE Helper-Scripts (Community Edition) 
-- [jdx/hk](https://github.com/jdx/hk) ([v2.16.0](https://github.com/jdx/hk/releases/tag/v2.16.0), 1 day ago) - git hooks and project lints
-- [docker/actions-toolkit](https://github.com/docker/actions-toolkit) ([v0.110.0](https://github.com/docker/actions-toolkit/releases/tag/v0.110.0), 6 days ago) - Toolkit for Docker (GitHub) Actions
-- [opentracing-contrib/go-gin](https://github.com/opentracing-contrib/go-gin) ([v2.0.3](https://github.com/opentracing-contrib/go-gin/releases/tag/v2.0.3), 3 months ago) - OpenTracing middleware for gin-gonic
+## 🔨 Recent pull requests
 
-#### 🔨 My recent Pull Requests
+- [feat: let the workspace widget order its cells](https://github.com/stablebox/StableBar/pull/978) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 4 days ago</sub>
+- [Refactor AdGuard Home update process](https://github.com/community-scripts/ProxmoxVE/pull/19291) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 4 days ago</sub>
+- [Build krp-curl in a GitHub Action](https://github.com/kube-rbac-proxy/kube-rbac-proxy/pull/367) — [`kube-rbac-proxy/kube-rbac-proxy`](https://github.com/kube-rbac-proxy/kube-rbac-proxy) <sub>· 5 days ago</sub>
+- [Add golangci-lint](https://github.com/alecthomas/kingpin/pull/354) — [`alecthomas/kingpin`](https://github.com/alecthomas/kingpin) <sub>· 1 week ago</sub>
+- [Build modules for NGINX 1.30.8 and 1.31.10](https://github.com/opentracing-contrib/nginx-opentracing/pull/1385) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 2 weeks ago</sub>
 
-- [Refactor AdGuard Home update process](https://github.com/community-scripts/ProxmoxVE/pull/19291) on [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) (5 days ago)
-- [feat: let the workspace widget order its cells](https://github.com/stablebox/StableBar/pull/978) on [stablebox/StableBar](https://github.com/stablebox/StableBar) (6 days ago)
-- [feat(global): add smartrecruiters-search](https://github.com/ai-job-search-dev/community-portals/pull/71) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (1 week ago)
-- [feat(global): add oraclecloud-search](https://github.com/ai-job-search-dev/community-portals/pull/70) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (1 week ago)
-- [feat(global): add workable-search](https://github.com/ai-job-search-dev/community-portals/pull/69) on [ai-job-search-dev/community-portals](https://github.com/ai-job-search-dev/community-portals) (1 week ago)
+## 🔭 Latest releases I contributed to
 
-#### ⭐ Recent Stars
+- [`2026-12-04`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-04) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 3 days ago</sub>
+- [`v0.52.0`](https://github.com/opentracing-contrib/nginx-opentracing/releases/tag/v0.52.0) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 week ago</sub>
+- [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
+- [`v2.8.2`](https://github.com/jdx/hk/releases/tag/v2.8.2) — [`jdx/hk`](https://github.com/jdx/hk) <sub>· 1 month ago</sub>
+- [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
 
-- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows (5 days ago)
-- [evan-liu/karabiner.ts](https://github.com/evan-liu/karabiner.ts) - Write Karabiner-Elements configuration in TypeScript (6 days ago)
-- [stablebox/StableBar](https://github.com/stablebox/StableBar) - A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or KiwiDesk workspaces. A free, open-source alternative to SketchyBar. (6 days ago)
-- [junegunn/fzf](https://github.com/junegunn/fzf) - :cherry_blossom: A command-line fuzzy finder (1 week ago)
-- [tj/git-extras](https://github.com/tj/git-extras) - GIT utilities -- repo summary, repl, changelog population, author commit percentages and more (1 week ago)
+## 🌟 Popular projects I've contributed to
 
-#### 👯 Check out some of my recent followers
+- [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· ⭐ 30k</sub>
+- [`bitwarden/clients`](https://github.com/bitwarden/clients) — Bitwarden client apps (web, browser extension, desktop, and cli). <sub>· ⭐ 14k</sub>
+- [`FelixKratz/JankyBorders`](https://github.com/FelixKratz/JankyBorders) — A lightweight window border system for macOS <sub>· ⭐ 3.9k</sub>
+- [`jdx/hk`](https://github.com/jdx/hk) — git hooks and project lints <sub>· ⭐ 1.4k</sub>
+- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· ⭐ 512</sub>
 
-- [nupjawa979-stack](https://github.com/nupjawa979-stack)
-- [PedroAfonso452](https://github.com/PedroAfonso452)
-- [lucaslim9729](https://github.com/lucaslim9729)
-- [abdulwasiibro](https://github.com/abdulwasiibro)
-- [foyezkafi](https://github.com/foyezkafi)
+## 🌱 Latest projects
 
-#### 💬 Feedback
+- [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
+- [`lucacome/adguardlogs`](https://github.com/lucacome/adguardlogs) — Analyze AdGuard query logs <sub>· 6 months ago</sub>
+- [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· 7 months ago</sub>
+- [`lucacome/homebrew-tap`](https://github.com/lucacome/homebrew-tap) — Homebrew Formulae to my binaries <sub>· 1 year ago</sub>
+- [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· 1 year ago</sub>
 
-Say Hello, I don't bite!
+## ⭐ Recent stars
 
-#### ☕ Buy me a coffee
+- [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 5 days ago</sub>
+- [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 6 days ago</sub>
+- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 6 days ago</sub>
+- [`junegunn/fzf`](https://github.com/junegunn/fzf) — :cherry_blossom: A command-line fuzzy finder <sub>· 1 week ago</sub>
+- [`tj/git-extras`](https://github.com/tj/git-extras) — GIT utilities -- repo summary, repl, changelog population, author commit percentages and more <sub>· 1 week ago</sub>
 
-If you find my work helpful or interesting, consider buying me a coffee!
+## 👯 Recent followers
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/lucacome)
+<a href="https://github.com/nupjawa979-stack" title="nupjawa979-stack"><img src="https://github.com/nupjawa979-stack.png?size=160" width="49" height="49" alt="nupjawa979-stack"></a> <a href="https://github.com/abdulwasiibro" title="abdulwasiibro"><img src="https://github.com/abdulwasiibro.png?size=160" width="49" height="49" alt="abdulwasiibro"></a> <a href="https://github.com/foyezkafi" title="foyezkafi"><img src="https://github.com/foyezkafi.png?size=160" width="49" height="49" alt="foyezkafi"></a> <a href="https://github.com/lucaslim9729" title="lucaslim9729"><img src="https://github.com/lucaslim9729.png?size=160" width="49" height="49" alt="lucaslim9729"></a> <a href="https://github.com/cherylqian209-cmyk" title="cherylqian209-cmyk"><img src="https://github.com/cherylqian209-cmyk.png?size=160" width="49" height="49" alt="cherylqian209-cmyk"></a> <a href="https://github.com/buraksocial" title="buraksocial"><img src="https://github.com/buraksocial.png?size=160" width="49" height="49" alt="buraksocial"></a> <a href="https://github.com/LinuxJS" title="LinuxJS"><img src="https://github.com/LinuxJS.png?size=160" width="49" height="49" alt="LinuxJS"></a> <a href="https://github.com/VIEJOSANO" title="VIEJOSANO"><img src="https://github.com/VIEJOSANO.png?size=160" width="49" height="49" alt="VIEJOSANO"></a> <a href="https://github.com/SAMUEL-52" title="SAMUEL-52"><img src="https://github.com/SAMUEL-52.png?size=160" width="49" height="49" alt="SAMUEL-52"></a> <a href="https://github.com/codev612" title="codev612"><img src="https://github.com/codev612.png?size=160" width="49" height="49" alt="codev612"></a> <a href="https://github.com/investor-wallflex" title="investor-wallflex"><img src="https://github.com/investor-wallflex.png?size=160" width="49" height="49" alt="investor-wallflex"></a> <a href="https://github.com/PedroAfonso452" title="PedroAfonso452"><img src="https://github.com/PedroAfonso452.png?size=160" width="49" height="49" alt="PedroAfonso452"></a> <a href="https://github.com/starsentry" title="starsentry"><img src="https://github.com/starsentry.png?size=160" width="49" height="49" alt="starsentry"></a> <a href="https://github.com/superdragonstar1226" title="superdragonstar1226"><img src="https://github.com/superdragonstar1226.png?size=160" width="49" height="49" alt="superdragonstar1226"></a> <a href="https://github.com/Amirjobi" title="Amirjobi"><img src="https://github.com/Amirjobi.png?size=160" width="49" height="49" alt="Amirjobi"></a> <a href="https://github.com/miledxz" title="miledxz"><img src="https://github.com/miledxz.png?size=160" width="49" height="49" alt="miledxz"></a>
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=lucacome.visitor-badge)
-#
+<div align="center">
+
+Previously at @nginx — if my work is useful to you, you can buy me a coffee ☕
+
+[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/lucacome)
+
+</div>
