@@ -337,7 +337,7 @@ const out = [
   ...section("👯 Recent followers", [
     followers
       // 23 avatars + word-spaces fill the 846px profile column
-      .map((f) => `<a href="${f.html_url}" title="${f.login}"><img src="https://github.com/${f.login}.png?size=96" width="33" height="33" alt="${f.login}"></a>`)
+      .map((f) => `<a href="${f.html_url}" title="${f.login}"><img src="https://github.com/${f.login}.png?size=96" width="32" height="32" alt="${f.login}"></a>`)
       .join(" "),
     "",
   ]),
