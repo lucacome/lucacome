@@ -7,6 +7,13 @@ import { writeFile } from "node:fs/promises";
 
 const LOGIN = "lucacome";
 const NAME = "Luca";
+const TAGS = [
+  { label: "Go", color: "00ADD8", logo: "go", url: "https://go.dev" },
+  { label: "Kubernetes", color: "326CE5", logo: "kubernetes", url: "https://kubernetes.io" },
+  { label: "Docker", color: "2496ED", logo: "docker", url: "https://www.docker.com" },
+  { label: "TypeScript", color: "3178C6", logo: "typescript", url: "https://www.typescriptlang.org" },
+  { label: "GitHub Actions", color: "2088FF", logo: "githubactions", url: "https://github.com/features/actions" },
+];
 const SELF = `${LOGIN}/${LOGIN}`;
 const WINDOW_DAYS = 90;
 const TOKEN = process.env.GH_TOKEN ?? process.env.GITHUB_TOKEN;
@@ -82,7 +89,6 @@ const { user } = await gql<{
   user: {
     id: string;
     followers: { totalCount: number };
-    repositories: { totalCount: number };
     contributionsCollection: {
       commitContributionsByRepository: { repository: RepoRef; contributions: { totalCount: number } }[];
     };
@@ -92,7 +98,6 @@ const { user } = await gql<{
      user(login:$login){
        id
        followers{ totalCount }
-       repositories(ownerAffiliations:[OWNER]){ totalCount }
        contributionsCollection(from:$from){
          commitContributionsByRepository(maxRepositories:100){
            repository{ nameWithOwner url description isPrivate }
@@ -292,11 +297,13 @@ const popular = extras.repositoriesContributedTo.nodes
 const out = [
   `<div align="center">`,
   "",
-  `# Hi there 👋 I'm ${NAME}`,
+  `## Hi there 👋 I'm ${NAME}`,
   "",
-  `![profile views](https://visitor-badge.laobi.icu/badge?page_id=${LOGIN}.visitor-badge)`,
-  `![followers](https://img.shields.io/github/followers/${LOGIN}?label=followers&style=flat-square&color=0e75b6)`,
-  `![repositories](https://img.shields.io/badge/repositories-${user.repositories.totalCount}-0e75b6?style=flat-square)`,
+  TAGS.map(
+    (t) =>
+      `[![${t.label}](https://img.shields.io/badge/${encodeURIComponent(t.label)}-${t.color}?style=flat-square${t.logo ? `&logo=${t.logo}&logoColor=white` : ""})](${t.url})`,
+  ).join("\n"),
+  "",
   "",
   `</div>`,
   "",
@@ -339,6 +346,8 @@ const out = [
   `Previously at [@nginx](https://github.com/nginx) — if my work is useful to you, you can buy me a coffee ☕`,
   "",
   `[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/${LOGIN})`,
+  "",
+  `![profile views](https://visitor-badge.laobi.icu/badge?page_id=${LOGIN}.visitor-badge)`,
   "",
   `</div>`,
 ];

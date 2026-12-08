@@ -1,10 +1,12 @@
 <div align="center">
 
-# Hi there 👋 I'm Luca
+## Hi there 👋 I'm Luca
 
-![profile views](https://visitor-badge.laobi.icu/badge?page_id=lucacome.visitor-badge)
-![followers](https://img.shields.io/github/followers/lucacome?label=followers&style=flat-square&color=0e75b6)
-![repositories](https://img.shields.io/badge/repositories-117-0e75b6?style=flat-square)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)](https://kubernetes.io)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 </div>
 
@@ -65,5 +67,7 @@
 Previously at [@nginx](https://github.com/nginx) — if my work is useful to you, you can buy me a coffee ☕
 
 [![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/lucacome)
+
+![profile views](https://visitor-badge.laobi.icu/badge?page_id=lucacome.visitor-badge)
 
 </div>
