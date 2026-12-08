@@ -336,7 +336,7 @@ const out = [
   ]),
   `<div align="center">`,
   "",
-  `Previously at @nginx — if my work is useful to you, you can buy me a coffee ☕`,
+  `Previously at [@nginx](https://github.com/nginx) — if my work is useful to you, you can buy me a coffee ☕`,
   "",
   `[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/${LOGIN})`,
   "",
