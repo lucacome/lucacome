@@ -8,7 +8,7 @@
 
 </div>
 
-## 👷 What I'm working on
+### 👷 What I'm working on
 
 - [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 4 days ago</sub>
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 4 days ago</sub>
@@ -16,7 +16,7 @@
 - [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
 - [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 2 weeks ago</sub>
 
-## 🔨 Recent pull requests
+### 🔨 Recent pull requests
 
 - [feat: let the workspace widget order its cells](https://github.com/stablebox/StableBar/pull/978) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 4 days ago</sub>
 - [Refactor AdGuard Home update process](https://github.com/community-scripts/ProxmoxVE/pull/19291) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 4 days ago</sub>
@@ -24,7 +24,7 @@
 - [Add golangci-lint](https://github.com/alecthomas/kingpin/pull/354) — [`alecthomas/kingpin`](https://github.com/alecthomas/kingpin) <sub>· 1 week ago</sub>
 - [Build modules for NGINX 1.30.8 and 1.31.10](https://github.com/opentracing-contrib/nginx-opentracing/pull/1385) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 2 weeks ago</sub>
 
-## 🔭 Latest releases I contributed to
+### 🔭 Latest releases I contributed to
 
 - [`2026-12-04`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-04) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 3 days ago</sub>
 - [`v0.52.0`](https://github.com/opentracing-contrib/nginx-opentracing/releases/tag/v0.52.0) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 week ago</sub>
@@ -32,7 +32,7 @@
 - [`v2.8.2`](https://github.com/jdx/hk/releases/tag/v2.8.2) — [`jdx/hk`](https://github.com/jdx/hk) <sub>· 1 month ago</sub>
 - [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
 
-## 🌟 Popular projects I've contributed to
+### 🌟 Popular projects I've contributed to
 
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· ⭐ 30k</sub>
 - [`bitwarden/clients`](https://github.com/bitwarden/clients) — Bitwarden client apps (web, browser extension, desktop, and cli). <sub>· ⭐ 14k</sub>
@@ -40,7 +40,7 @@
 - [`jdx/hk`](https://github.com/jdx/hk) — git hooks and project lints <sub>· ⭐ 1.4k</sub>
 - [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· ⭐ 512</sub>
 
-## 🌱 Latest projects
+### 🌱 Latest projects
 
 - [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
 - [`lucacome/adguardlogs`](https://github.com/lucacome/adguardlogs) — Analyze AdGuard query logs <sub>· 6 months ago</sub>
@@ -48,7 +48,7 @@
 - [`lucacome/homebrew-tap`](https://github.com/lucacome/homebrew-tap) — Homebrew Formulae to my binaries <sub>· 1 year ago</sub>
 - [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· 1 year ago</sub>
 
-## ⭐ Recent stars
+### ⭐ Recent stars
 
 - [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 5 days ago</sub>
 - [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 6 days ago</sub>
@@ -56,7 +56,7 @@
 - [`junegunn/fzf`](https://github.com/junegunn/fzf) — :cherry_blossom: A command-line fuzzy finder <sub>· 1 week ago</sub>
 - [`tj/git-extras`](https://github.com/tj/git-extras) — GIT utilities -- repo summary, repl, changelog population, author commit percentages and more <sub>· 1 week ago</sub>
 
-## 👯 Recent followers
+### 👯 Recent followers
 
 <a href="https://github.com/nupjawa979-stack" title="nupjawa979-stack"><img src="https://github.com/nupjawa979-stack.png?size=160" width="49" height="49" alt="nupjawa979-stack"></a> <a href="https://github.com/abdulwasiibro" title="abdulwasiibro"><img src="https://github.com/abdulwasiibro.png?size=160" width="49" height="49" alt="abdulwasiibro"></a> <a href="https://github.com/foyezkafi" title="foyezkafi"><img src="https://github.com/foyezkafi.png?size=160" width="49" height="49" alt="foyezkafi"></a> <a href="https://github.com/lucaslim9729" title="lucaslim9729"><img src="https://github.com/lucaslim9729.png?size=160" width="49" height="49" alt="lucaslim9729"></a> <a href="https://github.com/cherylqian209-cmyk" title="cherylqian209-cmyk"><img src="https://github.com/cherylqian209-cmyk.png?size=160" width="49" height="49" alt="cherylqian209-cmyk"></a> <a href="https://github.com/buraksocial" title="buraksocial"><img src="https://github.com/buraksocial.png?size=160" width="49" height="49" alt="buraksocial"></a> <a href="https://github.com/LinuxJS" title="LinuxJS"><img src="https://github.com/LinuxJS.png?size=160" width="49" height="49" alt="LinuxJS"></a> <a href="https://github.com/VIEJOSANO" title="VIEJOSANO"><img src="https://github.com/VIEJOSANO.png?size=160" width="49" height="49" alt="VIEJOSANO"></a> <a href="https://github.com/SAMUEL-52" title="SAMUEL-52"><img src="https://github.com/SAMUEL-52.png?size=160" width="49" height="49" alt="SAMUEL-52"></a> <a href="https://github.com/codev612" title="codev612"><img src="https://github.com/codev612.png?size=160" width="49" height="49" alt="codev612"></a> <a href="https://github.com/investor-wallflex" title="investor-wallflex"><img src="https://github.com/investor-wallflex.png?size=160" width="49" height="49" alt="investor-wallflex"></a> <a href="https://github.com/PedroAfonso452" title="PedroAfonso452"><img src="https://github.com/PedroAfonso452.png?size=160" width="49" height="49" alt="PedroAfonso452"></a> <a href="https://github.com/starsentry" title="starsentry"><img src="https://github.com/starsentry.png?size=160" width="49" height="49" alt="starsentry"></a> <a href="https://github.com/superdragonstar1226" title="superdragonstar1226"><img src="https://github.com/superdragonstar1226.png?size=160" width="49" height="49" alt="superdragonstar1226"></a> <a href="https://github.com/Amirjobi" title="Amirjobi"><img src="https://github.com/Amirjobi.png?size=160" width="49" height="49" alt="Amirjobi"></a> <a href="https://github.com/miledxz" title="miledxz"><img src="https://github.com/miledxz.png?size=160" width="49" height="49" alt="miledxz"></a>
 

@@ -67,7 +67,7 @@ const when = (iso?: string | null) => (iso ? ` <sub>· ${humanize(iso)}</sub>` :
 const repoCode = (nameWithOwner: string, url: string) => `[\`${nameWithOwner}\`](${url})`;
 const entry = (head: string, description?: string | null, date?: string | null) =>
   `- ${head}${text(description) ? ` — ${text(description)}` : ""}${when(date)}`;
-const section = (title: string, lines: string[]) => (lines.length ? [`## ${title}`, "", ...lines, ""] : []);
+const section = (title: string, lines: string[]) => (lines.length ? [`### ${title}`, "", ...lines, ""] : []);
 const split = (nameWithOwner: string) => {
   const [owner, name] = nameWithOwner.split("/");
   return { owner, name };
