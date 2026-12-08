@@ -4,6 +4,7 @@
  * Usage: GH_TOKEN=$(gh auth token) bun scripts/readme.ts
  */
 import { writeFile } from "node:fs/promises";
+import { entry, newestFor, repoCode, section, split, stars, text, when } from "./lib.ts";
 
 const LOGIN = "lucacome";
 const NAME = "Luca";
@@ -48,38 +49,6 @@ async function rest<T>(path: string): Promise<T> {
   return (await res.json()) as T;
 }
 
-function humanize(iso: string): string {
-  const days = Math.floor((Date.now() - Date.parse(iso)) / 86_400_000);
-  if (days <= 0) return "today";
-  if (days === 1) return "1 day ago";
-  if (days < 7) return `${days} days ago`;
-  if (days < 14) return "1 week ago";
-  if (days < 30) return `${Math.floor(days / 7)} weeks ago`;
-  if (days < 60) return "1 month ago";
-  if (days < 365) return `${Math.floor(days / 30)} months ago`;
-  const years = Math.floor(days / 365);
-  return years === 1 ? "1 year ago" : `${years} years ago`;
-}
-
-const text = (s?: string | null, max = 110) => {
-  const one = (s ?? "").replace(/\s+/g, " ").trim();
-  let clipped = one;
-  if (one.length > max) {
-    const cut = one.slice(0, max);
-    clipped = `${cut.slice(0, cut.lastIndexOf(" ") > 40 ? cut.lastIndexOf(" ") : cut.length).trimEnd()}…`;
-  }
-  return clipped.replace(/\|/g, "\\|");
-};
-const when = (iso?: string | null) => (iso ? ` <sub>· ${humanize(iso)}</sub>` : "");
-const repoCode = (nameWithOwner: string, url: string) => `[\`${nameWithOwner}\`](${url})`;
-const entry = (head: string, description?: string | null, date?: string | null) =>
-  `- ${head}${text(description) ? ` — ${text(description)}` : ""}${when(date)}`;
-const section = (title: string, lines: string[]) => (lines.length ? [`### ${title}`, "", ...lines, ""] : []);
-const split = (nameWithOwner: string) => {
-  const [owner, name] = nameWithOwner.split("/");
-  return { owner, name };
-};
-
 type RepoRef = { nameWithOwner: string; url: string; description: string | null; isPrivate: boolean };
 
 // --- profile -------------------------------------------------------------
@@ -92,7 +61,7 @@ const { user } = await gql<{
     contributionsCollection: {
       commitContributionsByRepository: { repository: RepoRef; contributions: { totalCount: number } }[];
     };
-  };
+  } | null;
 }>(
   `query($login:String!, $from:DateTime!){
      user(login:$login){
@@ -108,6 +77,7 @@ const { user } = await gql<{
    }`,
   { login: LOGIN, from: since },
 );
+if (!user) throw new Error(`GH_TOKEN cannot read user ${LOGIN}`);
 
 // --- pull requests: open or merged only, never closed-unmerged -----------
 const { search: prSearch } = await gql<{
@@ -132,17 +102,15 @@ const pullRequests = prSearch.nodes
   .slice(0, 5);
 
 // --- repos I work on, with my latest commit in each ----------------------
-const worked = new Map<string, { repo: RepoRef; at: string | null }>();
+const worked = new Map<string, RepoRef>();
 for (const c of user.contributionsCollection.commitContributionsByRepository) {
   if (c.repository.isPrivate || c.repository.nameWithOwner === SELF) continue;
-  worked.set(c.repository.nameWithOwner, { repo: c.repository, at: null });
+  worked.set(c.repository.nameWithOwner, c.repository);
 }
 for (const pr of pullRequests) {
-  if (!worked.has(pr.repository.nameWithOwner)) {
-    worked.set(pr.repository.nameWithOwner, { repo: pr.repository, at: null });
-  }
+  if (!worked.has(pr.repository.nameWithOwner)) worked.set(pr.repository.nameWithOwner, pr.repository);
 }
-const workedRepos = [...worked.values()].map((w) => w.repo);
+const workedRepos = [...worked.values()];
 
 const dateVars: Record<string, string> = { id: user.id };
 const dateFields = workedRepos
@@ -156,12 +124,15 @@ const dateFields = workedRepos
   })
   .join("\n");
 
-const dateData = await gql<Record<string, { defaultBranchRef: { target: { history: { nodes: { committedDate: string }[] } } | null } | null } | null>>(
-  `query($id:ID!, ${workedRepos.map((_, i) => `$o${i}:String!, $n${i}:String!`).join(", ")}){
-     ${dateFields}
-   }`,
-  dateVars,
-);
+type DateData = Record<string, { defaultBranchRef: { target: { history: { nodes: { committedDate: string }[] } } | null } | null } | null>;
+const dateData: DateData = workedRepos.length
+  ? await gql<DateData>(
+      `query($id:ID!, ${workedRepos.map((_, i) => `$o${i}:String!, $n${i}:String!`).join(", ")}){
+         ${dateFields}
+       }`,
+      dateVars,
+    )
+  : {};
 
 const prDates = new Map(pullRequests.map((pr) => [pr.repository.nameWithOwner, pr.updatedAt]));
 const lastCommit = new Map(
@@ -178,20 +149,39 @@ const workingOn = workedRepos
   .sort((a, b) => (b.at ?? "").localeCompare(a.at ?? ""))
   .slice(0, 5);
 
-// --- releases in the repos I work on -------------------------------------
-const { user: owned } = await gql<{ user: { repositories: { nodes: RepoRef[] } } }>(
+// --- projects, stars, releases -------------------------------------------
+const { user: extras } = await gql<{
+  user: {
+    byCreated: { nodes: (RepoRef & { createdAt: string })[] };
+    byPushed: { nodes: RepoRef[] };
+    repositoriesContributedTo: { nodes: (RepoRef & { stargazerCount: number })[] };
+    starredRepositories: { edges: { starredAt: string; node: RepoRef }[] };
+  };
+}>(
   `query($login:String!){
      user(login:$login){
-       repositories(first:20, ownerAffiliations:[OWNER], isFork:false,
+       byCreated: repositories(first:20, ownerAffiliations:[OWNER], isFork:false,
+                    orderBy:{field:CREATED_AT, direction:DESC}){
+         nodes{ nameWithOwner url description isPrivate createdAt }
+       }
+       byPushed: repositories(first:20, ownerAffiliations:[OWNER], isFork:false,
                     orderBy:{field:PUSHED_AT, direction:DESC}){
          nodes{ nameWithOwner url description isPrivate }
+       }
+       repositoriesContributedTo(first:20, includeUserRepositories:false,
+                                 contributionTypes:[COMMIT, PULL_REQUEST],
+                                 orderBy:{field:STARGAZERS, direction:DESC}){
+         nodes{ nameWithOwner url description isPrivate stargazerCount }
+       }
+       starredRepositories(first:5, orderBy:{field:STARRED_AT, direction:DESC}){
+         edges{ starredAt node{ nameWithOwner url description } }
        }
      }
    }`,
   { login: LOGIN },
 );
 
-const mine = owned.repositories.nodes.filter((r) => !r.isPrivate && r.nameWithOwner !== SELF);
+const mine = extras.byPushed.nodes.filter((r) => !r.isPrivate && r.nameWithOwner !== SELF);
 const ownedNames = new Set(mine.map((r) => r.nameWithOwner));
 const contributed = workedRepos.filter((r) => !ownedNames.has(r.nameWithOwner));
 const candidates = [...new Set([...mine.map((r) => r.nameWithOwner), ...contributed.map((r) => r.nameWithOwner), ...pullRequests.map((pr) => pr.repository.nameWithOwner)])].slice(0, 30);
@@ -219,12 +209,14 @@ const releaseFields = candidates
   })
   .join("\n");
 
-const releaseData = await gql<Record<string, { nameWithOwner: string; releases: { nodes: ReleaseNode[] } } | null>>(
-  `query(${candidates.map((_, i) => `$o${i}:String!, $n${i}:String!`).join(", ")}){
-     ${releaseFields}
-   }`,
-  releaseVars,
-);
+const releaseData: Record<string, { nameWithOwner: string; releases: { nodes: ReleaseNode[] } } | null> = candidates.length
+  ? await gql<Record<string, { nameWithOwner: string; releases: { nodes: ReleaseNode[] } } | null>>(
+      `query(${candidates.map((_, i) => `$o${i}:String!, $n${i}:String!`).join(", ")}){
+         ${releaseFields}
+       }`,
+      releaseVars,
+    )
+  : {};
 
 const usable = (rel: ReleaseNode) => Boolean(rel.publishedAt) && !rel.isDraft && !rel.isPrerelease;
 const byRepo = new Map(
@@ -233,18 +225,9 @@ const byRepo = new Map(
     .map((r) => [r.nameWithOwner, r.releases.nodes.filter(usable)]),
 );
 
-// A release in someone else's repo only counts if it shipped my work: the
-// oldest release published after my newest commit there. Assumes the release
-// branch includes the default branch.
-const newestFor = (repo: string, rels: ReleaseNode[]) => {
-  const mine = lastCommit.get(repo);
-  if (!mine) return undefined;
-  return rels.filter((r) => Date.parse(r.publishedAt!) >= Date.parse(mine)).at(-1);
-};
-
 const releases = [...byRepo]
   .map(([repo, rels]) => {
-    const rel = ownedNames.has(repo) ? rels[0] : newestFor(repo, rels);
+    const rel = ownedNames.has(repo) ? rels[0] : newestFor(rels, lastCommit.get(repo) ?? undefined);
     return rel ? { repo, rel } : undefined;
   })
   .filter((r): r is { repo: string; rel: ReleaseNode } => Boolean(r))
@@ -252,42 +235,19 @@ const releases = [...byRepo]
 
 const latestReleases = releases.slice(0, 5);
 
-// --- projects, stars, followers -----------------------------------------
-const { user: extras } = await gql<{
-  user: {
-    repositories: { nodes: (RepoRef & { createdAt: string })[] };
-    repositoriesContributedTo: { nodes: (RepoRef & { stargazerCount: number })[] };
-    starredRepositories: { edges: { starredAt: string; node: RepoRef }[] };
-  };
-}>(
-  `query($login:String!){
-     user(login:$login){
-       repositories(first:20, ownerAffiliations:[OWNER], isFork:false,
-                    orderBy:{field:CREATED_AT, direction:DESC}){
-         nodes{ nameWithOwner url description isPrivate createdAt }
-       }
-       repositoriesContributedTo(first:20, includeUserRepositories:false,
-                                 contributionTypes:[COMMIT, PULL_REQUEST],
-                                 orderBy:{field:STARGAZERS, direction:DESC}){
-         nodes{ nameWithOwner url description isPrivate stargazerCount }
-       }
-       starredRepositories(first:5, orderBy:{field:STARRED_AT, direction:DESC}){
-         edges{ starredAt node{ nameWithOwner url description } }
-       }
-     }
-   }`,
-  { login: LOGIN },
-);
-
+// --- followers ------------------------------------------------------------
 // REST lists followers oldest -> newest; newest live on the last page.
 const lastPage = Math.max(1, Math.ceil(user.followers.totalCount / 100));
+const pages = [lastPage - 1, lastPage].filter((p) => p >= 1);
 const followers = (
-  await rest<{ login: string; html_url: string }[]>(`/users/${LOGIN}/followers?per_page=100&page=${lastPage}`)
+  await Promise.all(
+    pages.map((p) => rest<{ login: string; html_url: string }[]>(`/users/${LOGIN}/followers?per_page=100&page=${p}`)),
+  )
 )
+  .flat()
   .slice(-23)
   .reverse();
 
-const stars = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10_000 ? 0 : 1)}k` : `${n}`);
 const popular = extras.repositoriesContributedTo.nodes
   .filter((r) => !r.isPrivate && r.nameWithOwner !== SELF)
   .sort((a, b) => b.stargazerCount - a.stargazerCount)
@@ -325,7 +285,7 @@ const out = [
   ),
   ...section(
     "🌱 Latest projects",
-    extras.repositories.nodes
+    extras.byCreated.nodes
       .filter((r) => !r.isPrivate)
       .slice(0, 5)
       .map((r) => entry(repoCode(r.nameWithOwner, r.url), r.description, r.createdAt)),
@@ -334,23 +294,23 @@ const out = [
     "⭐ Recent stars",
     extras.starredRepositories.edges.map((e) => entry(repoCode(e.node.nameWithOwner, e.node.url), e.node.description, e.starredAt)),
   ),
-  ...section("👯 Recent followers", [
-    followers
-      // 23 avatars + word-spaces fill the 846px profile column
-      .map((f) => `<a href="${f.html_url}" title="${f.login}"><img src="https://github.com/${f.login}.png?size=96" width="32" height="32" alt="${f.login}"></a>`)
-      .join(" "),
-    "",
-  ]),
+  ...(followers.length
+    ? section("👯 Recent followers", [
+        followers
+          // 23 avatars + word-spaces fill the 846px profile column
+          .map((f) => `<a href="${f.html_url}" title="${f.login}"><img src="https://github.com/${f.login}.png?size=96" width="32" height="32" alt="${f.login}"></a>`)
+          .join(" "),
+        "",
+      ])
+    : []),
   `<div align="center">`,
   "",
   `Previously at [@nginx](https://github.com/nginx) — if my work is useful to you, you can buy me a coffee ☕`,
   "",
   `[![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/${LOGIN})`,
   "",
-  `![profile views](https://visitor-badge.laobi.icu/badge?page_id=${LOGIN}.visitor-badge)`,
-  "",
   `</div>`,
 ];
 
-await writeFile("README.md", out.join("\n").replace(/\n{3,}/g, "\n\n") + "\n");
+await writeFile(new URL("../README.md", import.meta.url), out.join("\n").replace(/\n{3,}/g, "\n\n") + "\n");
 console.log(`README.md updated (${workingOn.length} repos in progress, ${latestReleases.length} releases)`);

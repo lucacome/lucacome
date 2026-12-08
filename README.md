@@ -45,7 +45,7 @@
 ### 🌱 Latest projects
 
 - [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
-- [`lucacome/adguardlogs`](https://github.com/lucacome/adguardlogs) — Analyze AdGuard query logs <sub>· 6 months ago</sub>
+- [`lucacome/adguardlogs`](https://github.com/lucacome/adguardlogs) — Analyze AdGuard query logs <sub>· 7 months ago</sub>
 - [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· 7 months ago</sub>
 - [`lucacome/homebrew-tap`](https://github.com/lucacome/homebrew-tap) — Homebrew Formulae to my binaries <sub>· 1 year ago</sub>
 - [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· 1 year ago</sub>
@@ -67,7 +67,5 @@
 Previously at [@nginx](https://github.com/nginx) — if my work is useful to you, you can buy me a coffee ☕
 
 [![Buy me a coffee](https://img.shields.io/badge/buy%20me%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/lucacome)
-
-![profile views](https://visitor-badge.laobi.icu/badge?page_id=lucacome.visitor-badge)
 
 </div>
