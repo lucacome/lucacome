@@ -279,7 +279,7 @@ const lastPage = Math.max(1, Math.ceil(user.followers.totalCount / 100));
 const followers = (
   await rest<{ login: string; html_url: string }[]>(`/users/${LOGIN}/followers?per_page=100&page=${lastPage}`)
 )
-  .slice(-16)
+  .slice(-23)
   .reverse();
 
 const stars = (n: number) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10_000 ? 0 : 1)}k` : `${n}`);
@@ -329,8 +329,8 @@ const out = [
   ),
   ...section("👯 Recent followers", [
     followers
-      // 16 avatars + word-spaces fill the 846px profile column
-      .map((f) => `<a href="${f.html_url}" title="${f.login}"><img src="https://github.com/${f.login}.png?size=160" width="49" height="49" alt="${f.login}"></a>`)
+      // 23 avatars + word-spaces fill the 846px profile column
+      .map((f) => `<a href="${f.html_url}" title="${f.login}"><img src="https://github.com/${f.login}.png?size=96" width="33" height="33" alt="${f.login}"></a>`)
       .join(" "),
     "",
   ]),
