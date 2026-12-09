@@ -13,22 +13,22 @@
 ### 👷 What I'm working on
 
 - [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 4 days ago</sub>
-- [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 4 days ago</sub>
-- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 5 days ago</sub>
-- [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
+- [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 5 days ago</sub>
+- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 6 days ago</sub>
+- [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 1 week ago</sub>
 - [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 2 weeks ago</sub>
 
 ### 🔨 Recent pull requests
 
 - [feat: let the workspace widget order its cells](https://github.com/stablebox/StableBar/pull/978) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 4 days ago</sub>
-- [Refactor AdGuard Home update process](https://github.com/community-scripts/ProxmoxVE/pull/19291) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 4 days ago</sub>
-- [Build krp-curl in a GitHub Action](https://github.com/kube-rbac-proxy/kube-rbac-proxy/pull/367) — [`kube-rbac-proxy/kube-rbac-proxy`](https://github.com/kube-rbac-proxy/kube-rbac-proxy) <sub>· 5 days ago</sub>
-- [Add golangci-lint](https://github.com/alecthomas/kingpin/pull/354) — [`alecthomas/kingpin`](https://github.com/alecthomas/kingpin) <sub>· 1 week ago</sub>
+- [Refactor AdGuard Home update process](https://github.com/community-scripts/ProxmoxVE/pull/19291) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 5 days ago</sub>
+- [Build krp-curl in a GitHub Action](https://github.com/kube-rbac-proxy/kube-rbac-proxy/pull/367) — [`kube-rbac-proxy/kube-rbac-proxy`](https://github.com/kube-rbac-proxy/kube-rbac-proxy) <sub>· 6 days ago</sub>
+- [Add golangci-lint](https://github.com/alecthomas/kingpin/pull/354) — [`alecthomas/kingpin`](https://github.com/alecthomas/kingpin) <sub>· 2 weeks ago</sub>
 - [Build modules for NGINX 1.30.8 and 1.31.10](https://github.com/opentracing-contrib/nginx-opentracing/pull/1385) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 2 weeks ago</sub>
 
 ### 🔭 Latest releases I contributed to
 
-- [`2026-12-04`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-04) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 3 days ago</sub>
+- [`2026-12-04`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-04) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 4 days ago</sub>
 - [`v0.52.0`](https://github.com/opentracing-contrib/nginx-opentracing/releases/tag/v0.52.0) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 week ago</sub>
 - [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
 - [`v2.8.2`](https://github.com/jdx/hk/releases/tag/v2.8.2) — [`jdx/hk`](https://github.com/jdx/hk) <sub>· 1 month ago</sub>
@@ -44,7 +44,7 @@
 
 ### 🌱 Latest projects
 
-- [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 6 days ago</sub>
+- [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 1 week ago</sub>
 - [`lucacome/adguardlogs`](https://github.com/lucacome/adguardlogs) — Analyze AdGuard query logs <sub>· 7 months ago</sub>
 - [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· 7 months ago</sub>
 - [`lucacome/homebrew-tap`](https://github.com/lucacome/homebrew-tap) — Homebrew Formulae to my binaries <sub>· 1 year ago</sub>
@@ -52,9 +52,9 @@
 
 ### ⭐ Recent stars
 
-- [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 5 days ago</sub>
-- [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 6 days ago</sub>
-- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 6 days ago</sub>
+- [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 6 days ago</sub>
+- [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 1 week ago</sub>
+- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 1 week ago</sub>
 - [`junegunn/fzf`](https://github.com/junegunn/fzf) — :cherry_blossom: A command-line fuzzy finder <sub>· 1 week ago</sub>
 - [`tj/git-extras`](https://github.com/tj/git-extras) — GIT utilities -- repo summary, repl, changelog population, author commit percentages and more <sub>· 1 week ago</sub>
 
