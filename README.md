@@ -12,24 +12,24 @@
 
 ### 👷 What I'm working on
 
-- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· today</sub>
 - [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
-- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· today</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 1 day ago</sub>
+- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 1 day ago</sub>
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 1 week ago</sub>
 - [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 1 week ago</sub>
 
 ### 🔨 Recent pull requests
 
-- [Update OpenResty image to 1.31.9.1 and build multi-arch](https://github.com/opentracing-contrib/nginx-opentracing/pull/1421) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· today</sub>
-- [Add .dockerignore, fix nightly platforms, drop gRPC stage](https://github.com/opentracing-contrib/nginx-opentracing/pull/1422) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· today</sub>
-- [Fix image parsing and diff bugs, drop toolkit and registry subclasses](https://github.com/lucacome/docker-image-update-checker/pull/765) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· today</sub>
-- [Merge duplicate propagation helpers, drop dead code](https://github.com/opentracing-contrib/nginx-opentracing/pull/1420) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· today</sub>
-- [Change insecure defaults: trust off, http.url without query](https://github.com/opentracing-contrib/nginx-opentracing/pull/1419) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· today</sub>
+- [Derive machine profile fields in config template](https://github.com/lucacome/dotfiles/pull/12) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
+- [Fix auth order, diff matching, and registry input validation](https://github.com/lucacome/docker-image-update-checker/pull/776) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· today</sub>
+- [Update OpenResty image to 1.31.9.1 and build multi-arch](https://github.com/opentracing-contrib/nginx-opentracing/pull/1421) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 day ago</sub>
+- [Add .dockerignore, fix nightly platforms, drop gRPC stage](https://github.com/opentracing-contrib/nginx-opentracing/pull/1422) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 day ago</sub>
+- [Fix image parsing and diff bugs, drop toolkit and registry subclasses](https://github.com/lucacome/docker-image-update-checker/pull/765) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 day ago</sub>
 
 ### 🔭 Latest releases I contributed to
 
-- [`v0.22.0`](https://github.com/stablebox/StableBar/releases/tag/v0.22.0) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· today</sub>
-- [`2026-12-04`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-04) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 6 days ago</sub>
+- [`v0.22.0`](https://github.com/stablebox/StableBar/releases/tag/v0.22.0) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 1 day ago</sub>
+- [`2026-12-04`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-04) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
 - [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
 - [`v2.8.2`](https://github.com/jdx/hk/releases/tag/v2.8.2) — [`jdx/hk`](https://github.com/jdx/hk) <sub>· 1 month ago</sub>
 - [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
@@ -52,7 +52,7 @@
 
 ### ⭐ Recent stars
 
-- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· today</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 1 day ago</sub>
 - [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 1 week ago</sub>
 - [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 1 week ago</sub>
 - [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 1 week ago</sub>
