@@ -13,47 +13,47 @@
 ### 👷 What I'm working on
 
 - [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
-- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 5 days ago</sub>
-- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 5 days ago</sub>
+- [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· today</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 6 days ago</sub>
+- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 6 days ago</sub>
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 1 week ago</sub>
-- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 1 week ago</sub>
 
 ### 🔨 Recent pull requests
 
-- [Update OpenResty image to 1.31.9.1 and build multi-arch](https://github.com/opentracing-contrib/nginx-opentracing/pull/1421) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 day ago</sub>
-- [Add .dockerignore, fix nightly platforms, drop gRPC stage](https://github.com/opentracing-contrib/nginx-opentracing/pull/1422) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 1 day ago</sub>
-- [Derive machine profile fields in config template](https://github.com/lucacome/dotfiles/pull/12) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 4 days ago</sub>
-- [Fix auth order, diff matching, and registry input validation](https://github.com/lucacome/docker-image-update-checker/pull/776) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 4 days ago</sub>
-- [Fix image parsing and diff bugs, drop toolkit and registry subclasses](https://github.com/lucacome/docker-image-update-checker/pull/765) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 5 days ago</sub>
+- [worktree](https://github.com/lucacome/dotfiles/pull/14) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
+- [Add temp-file rule to global opencode AGENTS.md](https://github.com/lucacome/dotfiles/pull/13) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
+- [ci(latex-smoke): move smoke tests into a Dockerfile](https://github.com/ai-job-search-dev/ai-job-search/pull/968) — [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) <sub>· today</sub>
+- [chore(ci): update all actions and use lockfile](https://github.com/ai-job-search-dev/ai-job-search/pull/967) — [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) <sub>· today</sub>
+- [Update OpenResty image to 1.31.9.1 and build multi-arch](https://github.com/opentracing-contrib/nginx-opentracing/pull/1421) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 2 days ago</sub>
 
 ### 🔭 Latest releases I contributed to
 
 - [`v0.22.0`](https://github.com/stablebox/StableBar/releases/tag/v0.22.0) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 5 days ago</sub>
-- [`2026-12-06`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-06) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
+- [`2026-12-07`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-07) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
 - [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
-- [`v2.9.0`](https://github.com/jdx/hk/releases/tag/v2.9.0) — [`jdx/hk`](https://github.com/jdx/hk) <sub>· 1 month ago</sub>
 - [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
+- [`v2.1.0`](https://github.com/lucacome/chrome-cli/releases/tag/v2.1.0) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· 7 months ago</sub>
 
 ### 🌟 Popular projects I've contributed to
 
+- [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· ⭐ 76k</sub>
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· ⭐ 30k</sub>
 - [`bitwarden/clients`](https://github.com/bitwarden/clients) — Bitwarden client apps (web, browser extension, desktop, and cli). <sub>· ⭐ 14k</sub>
 - [`FelixKratz/JankyBorders`](https://github.com/FelixKratz/JankyBorders) — A lightweight window border system for macOS <sub>· ⭐ 3.9k</sub>
 - [`jdx/hk`](https://github.com/jdx/hk) — git hooks and project lints <sub>· ⭐ 1.4k</sub>
-- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· ⭐ 512</sub>
 
 ### 🌱 Latest projects
 
 - [`lucacome/karabiner-config`](https://github.com/lucacome/karabiner-config) <sub>· 2 weeks ago</sub>
 - [`lucacome/adguardlogs`](https://github.com/lucacome/adguardlogs) — Analyze AdGuard query logs <sub>· 7 months ago</sub>
-- [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· 7 months ago</sub>
+- [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· 8 months ago</sub>
 - [`lucacome/homebrew-tap`](https://github.com/lucacome/homebrew-tap) — Homebrew Formulae to my binaries <sub>· 1 year ago</sub>
 - [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· 1 year ago</sub>
 
 ### ⭐ Recent stars
 
-- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 5 days ago</sub>
-- [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 1 week ago</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 6 days ago</sub>
+- [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 2 weeks ago</sub>
 - [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 2 weeks ago</sub>
 - [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 2 weeks ago</sub>
 - [`junegunn/fzf`](https://github.com/junegunn/fzf) — :cherry_blossom: A command-line fuzzy finder <sub>· 2 weeks ago</sub>
