@@ -12,24 +12,24 @@
 
 ### 👷 What I'm working on
 
-- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
 - [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· today</sub>
-- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 6 days ago</sub>
-- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 6 days ago</sub>
+- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 1 week ago</sub>
+- [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) — NGINX plugin for OpenTracing <sub>· 1 week ago</sub>
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· 1 week ago</sub>
 
 ### 🔨 Recent pull requests
 
-- [worktree](https://github.com/lucacome/dotfiles/pull/14) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
-- [Add temp-file rule to global opencode AGENTS.md](https://github.com/lucacome/dotfiles/pull/13) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
-- [ci(latex-smoke): move smoke tests into a Dockerfile](https://github.com/ai-job-search-dev/ai-job-search/pull/968) — [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) <sub>· today</sub>
+- [Add agent skill docs and glossary](https://github.com/lucacome/draft-release/pull/1217) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· today</sub>
+- [Refactor release notes pipeline](https://github.com/lucacome/draft-release/pull/1214) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· today</sub>
 - [chore(ci): update all actions and use lockfile](https://github.com/ai-job-search-dev/ai-job-search/pull/967) — [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) <sub>· today</sub>
-- [Update OpenResty image to 1.31.9.1 and build multi-arch](https://github.com/opentracing-contrib/nginx-opentracing/pull/1421) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· 2 days ago</sub>
+- [ci(latex-smoke): move smoke tests into a Dockerfile](https://github.com/ai-job-search-dev/ai-job-search/pull/968) — [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) <sub>· today</sub>
+- [Derive machine profile fields in config template](https://github.com/lucacome/dotfiles/pull/12) — [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
 
 ### 🔭 Latest releases I contributed to
 
-- [`v0.22.0`](https://github.com/stablebox/StableBar/releases/tag/v0.22.0) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 5 days ago</sub>
-- [`2026-12-07`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-07) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
+- [`v0.22.0`](https://github.com/stablebox/StableBar/releases/tag/v0.22.0) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 6 days ago</sub>
+- [`2026-12-08`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-08) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
 - [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
 - [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
 - [`v2.1.0`](https://github.com/lucacome/chrome-cli/releases/tag/v2.1.0) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· 7 months ago</sub>
@@ -52,11 +52,11 @@
 
 ### ⭐ Recent stars
 
-- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 6 days ago</sub>
+- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· today</sub>
+- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· today</sub>
+- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· today</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 1 week ago</sub>
 - [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 2 weeks ago</sub>
-- [`evan-liu/karabiner.ts`](https://github.com/evan-liu/karabiner.ts) — Write Karabiner-Elements configuration in TypeScript <sub>· 2 weeks ago</sub>
-- [`stablebox/StableBar`](https://github.com/stablebox/StableBar) — A native, customizable menu bar for macOS, with themes, widgets, popups and AeroSpace, yabai, OmniWM, Rift or… <sub>· 2 weeks ago</sub>
-- [`junegunn/fzf`](https://github.com/junegunn/fzf) — :cherry_blossom: A command-line fuzzy finder <sub>· 2 weeks ago</sub>
 
 ### 👯 Recent followers
 
