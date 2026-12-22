@@ -12,27 +12,27 @@
 
 ### 👷 What I'm working on
 
-- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· today</sub>
-- [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· today</sub>
-- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 1 day ago</sub>
-- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 1 day ago</sub>
-- [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· 2 days ago</sub>
+- [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· today</sub>
+- [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· today</sub>
+- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· 1 day ago</sub>
+- [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· 1 day ago</sub>
+- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 2 days ago</sub>
 
 ### 🔨 Recent pull requests
 
-- [Update AGENTS.md](https://github.com/lucacome/draft-release/pull/1235) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· today</sub>
-- [Add gh-actions-lock to mise](https://github.com/lucacome/draft-release/pull/1234) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· today</sub>
-- [Fix droast warnings and skip pin rules](https://github.com/lucacome/nginx-ubi/pull/736) — [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) <sub>· 1 day ago</sub>
-- [Add gh-actions-lock to mise](https://github.com/lucacome/nginx-ubi/pull/737) — [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) <sub>· 1 day ago</sub>
-- [Remove unused skill](https://github.com/lucacome/draft-release/pull/1233) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 day ago</sub>
+- [Fix plain swift build and migrate builds to mise](https://github.com/lucacome/chrome-cli/pull/37) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
+- [Document project guidelines and refresh README](https://github.com/lucacome/chrome-cli/pull/38) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
+- [Add trust/operation/binary-context tests; fix test harness races](https://github.com/opentracing-contrib/nginx-opentracing/pull/1417) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· today</sub>
+- [Fix duplicate tab detection for hash routes](https://github.com/lucacome/chrome-cli/pull/36) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
+- [Replace ScriptingBridge with batched AppleScript](https://github.com/lucacome/chrome-cli/pull/35) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
 
 ### 🔭 Latest releases I contributed to
 
-- [`v0.23.0`](https://github.com/stablebox/StableBar/releases/tag/v0.23.0) — [`stablebox/StableBar`](https://github.com/stablebox/StableBar) <sub>· 2 days ago</sub>
-- [`2026-12-11`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-11) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
+- [`2026-12-12`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-12) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
 - [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
 - [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
 - [`v2.1.0`](https://github.com/lucacome/chrome-cli/releases/tag/v2.1.0) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· 7 months ago</sub>
+- [`v1.0.0`](https://github.com/lucacome/tailout/releases/tag/v1.0.0) — [`lucacome/tailout`](https://github.com/lucacome/tailout) <sub>· 1 year ago</sub>
 
 ### 🌟 Popular projects I've contributed to
 
@@ -52,9 +52,9 @@
 
 ### ⭐ Recent stars
 
-- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 3 days ago</sub>
-- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 3 days ago</sub>
-- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· 3 days ago</sub>
+- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 4 days ago</sub>
+- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 4 days ago</sub>
+- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· 4 days ago</sub>
 - [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 1 week ago</sub>
 - [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 2 weeks ago</sub>
 
