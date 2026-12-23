@@ -13,22 +13,22 @@
 ### 👷 What I'm working on
 
 - [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) — Control Google Chrome from the command line <sub>· today</sub>
-- [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· today</sub>
-- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· 1 day ago</sub>
-- [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· 1 day ago</sub>
-- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 2 days ago</sub>
+- [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· today</sub>
+- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· today</sub>
+- [`lucacome/common`](https://github.com/lucacome/common) — Common files <sub>· today</sub>
+- [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· 1 day ago</sub>
 
 ### 🔨 Recent pull requests
 
-- [Fix plain swift build and migrate builds to mise](https://github.com/lucacome/chrome-cli/pull/37) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
-- [Document project guidelines and refresh README](https://github.com/lucacome/chrome-cli/pull/38) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
-- [Add trust/operation/binary-context tests; fix test harness races](https://github.com/opentracing-contrib/nginx-opentracing/pull/1417) — [`opentracing-contrib/nginx-opentracing`](https://github.com/opentracing-contrib/nginx-opentracing) <sub>· today</sub>
-- [Fix duplicate tab detection for hash routes](https://github.com/lucacome/chrome-cli/pull/36) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
-- [Replace ScriptingBridge with batched AppleScript](https://github.com/lucacome/chrome-cli/pull/35) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
+- [Exit 0 when closing tabs switch with Ctrl-C or Esc](https://github.com/lucacome/chrome-cli/pull/42) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
+- [Inject command runtime composition instead of global state](https://github.com/lucacome/chrome-cli/pull/41) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· today</sub>
+- [Use shared hk linting config](https://github.com/lucacome/docker-image-update-checker/pull/781) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· today</sub>
+- [Use shared labeler config from lucacome/common](https://github.com/lucacome/draft-release/pull/1243) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· today</sub>
+- [Share labeler config, extend test/dep rules, drop pre-commit](https://github.com/lucacome/common/pull/3) — [`lucacome/common`](https://github.com/lucacome/common) <sub>· today</sub>
 
 ### 🔭 Latest releases I contributed to
 
-- [`2026-12-12`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-12) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
+- [`2026-12-13`](https://github.com/community-scripts/ProxmoxVE/releases/tag/2026-12-13) — [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) <sub>· 1 week ago</sub>
 - [`v3.1.3`](https://github.com/lucacome/docker-image-update-checker/releases/tag/v3.1.3) — [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) <sub>· 1 month ago</sub>
 - [`v2.2.3`](https://github.com/lucacome/draft-release/releases/tag/v2.2.3) — [`lucacome/draft-release`](https://github.com/lucacome/draft-release) <sub>· 1 month ago</sub>
 - [`v2.1.0`](https://github.com/lucacome/chrome-cli/releases/tag/v2.1.0) — [`lucacome/chrome-cli`](https://github.com/lucacome/chrome-cli) <sub>· 7 months ago</sub>
@@ -38,7 +38,7 @@
 
 - [`ai-job-search-dev/ai-job-search`](https://github.com/ai-job-search-dev/ai-job-search) — The job search that runs on your machine. AI job application framework built on Claude Code: evaluate… <sub>· ⭐ 77k</sub>
 - [`community-scripts/ProxmoxVE`](https://github.com/community-scripts/ProxmoxVE) — Proxmox VE Helper-Scripts (Community Edition) <sub>· ⭐ 30k</sub>
-- [`bitwarden/clients`](https://github.com/bitwarden/clients) — Bitwarden client apps (web, browser extension, desktop, and cli). <sub>· ⭐ 14k</sub>
+- [`bitwarden/clients`](https://github.com/bitwarden/clients) — Bitwarden client apps (web, browser extension, desktop, and cli). <sub>· ⭐ 15k</sub>
 - [`FelixKratz/JankyBorders`](https://github.com/FelixKratz/JankyBorders) — A lightweight window border system for macOS <sub>· ⭐ 3.9k</sub>
 - [`jdx/hk`](https://github.com/jdx/hk) — git hooks and project lints <sub>· ⭐ 1.4k</sub>
 
@@ -52,9 +52,9 @@
 
 ### ⭐ Recent stars
 
-- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 4 days ago</sub>
-- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 4 days ago</sub>
-- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· 4 days ago</sub>
+- [`lucacome/dotfiles`](https://github.com/lucacome/dotfiles) <sub>· 5 days ago</sub>
+- [`lucacome/nginx-ubi`](https://github.com/lucacome/nginx-ubi) — NGINX Docker image based on Red Hat Universal Base Image <sub>· 5 days ago</sub>
+- [`lucacome/draft-release`](https://github.com/lucacome/draft-release) — Draft the next GitHub release <sub>· 5 days ago</sub>
 - [`lucacome/docker-image-update-checker`](https://github.com/lucacome/docker-image-update-checker) — Docker Image Update Checker Action <sub>· 1 week ago</sub>
 - [`max-sixty/worktrunk`](https://github.com/max-sixty/worktrunk) — Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows <sub>· 2 weeks ago</sub>
 
